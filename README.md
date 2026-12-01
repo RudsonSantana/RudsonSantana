@@ -119,13 +119,13 @@
 
 ---
 
-<div align="center"> 
+<!-- <div align="center"> 
 
 <h2 align="center">📊 Statics</h2>
 
-<!-- ![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=rudsonsantana&theme=radical)&nbsp; -->
+![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=rudsonsantana&theme=radical)&nbsp;
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rudsonsantana&show_icons=true&theme=radical"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rudsonsantana&layout=compact&langs_count=8&theme=radical"/><br>
 </div>
-<!-- ![Snake animation](https://github.com/RudsonSantana/RudsonSantana/blob/output/github-contribution-grid-snake.svg) -->
+![Snake animation](https://github.com/RudsonSantana/RudsonSantana/blob/output/github-contribution-grid-snake.svg) -->
 
